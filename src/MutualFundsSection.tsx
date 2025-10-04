@@ -124,6 +124,7 @@ export default function MutualFundsSection() {
           </p>
         </div>
       </div>
+      <ContactForm section="Mutual Funds" accentColor="text-green-600" />
     </div>
   );
 }
